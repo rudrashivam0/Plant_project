@@ -1,0 +1,19 @@
+# Environment Variables
+.env
+
+# Node dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs (optional)
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
