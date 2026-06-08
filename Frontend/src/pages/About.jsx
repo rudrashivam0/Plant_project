@@ -234,9 +234,9 @@ function TeamSection() {
             flex items-center justify-center backdrop-blur-3xl bg-white/40 rounded-3xl p-10">
             
             <div className="grid grid-cols-3 md:grid-cols-3 gap-12 text-center">
-              <TeamMember icon={<Zap className="text-green-700" />} name="Any" role="Design Lead" />
-              <TeamMember icon={<Droplet className="text-sky-500" />} name="Varun" role="Developer + ML" />
-              <TeamMember icon={<Users className="text-violet-600" />} name="ANY" role="Frontend Developer" />
+              <TeamMember icon={<Zap className="text-green-700" />} name="Shivam Sharma" role="Frontend Developer & Design Lead" />
+              <TeamMember icon={<Droplet className="text-sky-500" />} name="Prashant " role="Developer + ML" />
+            
             </div>
 
           </div>
